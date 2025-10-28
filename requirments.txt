@@ -1,0 +1,10 @@
+os
+re
+pyautogui
+pytesseract
+cv2
+time
+win32api
+win32con
+numpy
+PIL
